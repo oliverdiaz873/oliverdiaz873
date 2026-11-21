@@ -18,7 +18,7 @@ I'm a dedicated software engineer with a strong focus on backend development and
 
 <table style="border: none; background-color: inherit;">
   <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;"><strong>Frontend & Testing</strong></td>
+    <td style="border: none; background-color: inherit;"><strong>Frontend</strong></td>
   </tr>
   <tr style="border: none; background-color: inherit;">
     <td style="border: none; background-color: inherit;">
@@ -32,8 +32,6 @@ I'm a dedicated software engineer with a strong focus on backend development and
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" height="50">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="50" height="50">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="50" height="50">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="50" height="50">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="65" height="65">
     </td>
   </tr>
   <tr style="border: none; background-color: inherit;">
@@ -51,12 +49,23 @@ I'm a dedicated software engineer with a strong focus on backend development and
     </td>
   </tr>
   <tr style="border: none; background-color: inherit;">
+    <td style="border: none; background-color: inherit;"><strong>Testing</strong></td>
+  </tr>
+  <tr style="border: none; background-color: inherit;">
+    <td style="border: none; background-color: inherit;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="50" height="50">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="65" height="65">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" width="50" height="50">
+    </td>
+  </tr>
+  <tr style="border: none; background-color: inherit;">
     <td style="border: none; background-color: inherit;"><strong>DevOps & CI/CD</strong></td>
   </tr>
   <tr style="border: none; background-color: inherit;">
     <td style="border: none; background-color: inherit;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="50" height="50">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50">
     </td>
   </tr>
 </table>
