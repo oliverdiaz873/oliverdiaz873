@@ -69,14 +69,13 @@ My work ranges from a modular monolith banking API in Java to a bilingual news p
     </td>
   </tr>
   <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;"><strong>Tools & DevOps</strong></td>
+    <td style="border: none; background-color: inherit;"><strong>DevOps & CI/CD</strong></td>
   </tr>
   <tr style="border: none; background-color: inherit;">
     <td style="border: none; background-color: inherit;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="50" height="50" title="GitHub Actions">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50" title="Git">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50" title="Docker">
-      <br><sub>Git · GitHub Actions · Docker · Maven · Flyway · CI/CD</sub>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="50" height="50">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50">
     </td>
   </tr>
 </table>
