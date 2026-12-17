@@ -18,12 +18,12 @@ My work ranges from a modular monolith banking API in Java to a bilingual news p
 
 ## 🚀 Tech Stack
 
-<table style="border: none; background-color: inherit;">
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;"><strong>Backend</strong></td>
+<table>
+  <tr>
+    <td><strong>Backend</strong></td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;">
+  <tr>
+    <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50" height="50" title="Java 21">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="50" height="50" title="Spring Boot">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" height="50" title="Node.js">
@@ -32,11 +32,14 @@ My work ranges from a modular monolith banking API in Java to a bilingual news p
       <br><sub>Java 21 · Spring Boot · Node.js · NestJS · Express</sub>
     </td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;"><strong>Frontend</strong></td>
+</table>
+
+<table>
+  <tr>
+    <td><strong>Frontend</strong></td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;">
+  <tr>
+    <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50" title="JavaScript">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50" height="50" title="TypeScript">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" height="50" title="React">
@@ -47,32 +50,41 @@ My work ranges from a modular monolith banking API in Java to a bilingual news p
       <br><sub>JavaScript · TypeScript · React · Next.js · Angular · HTML/CSS</sub>
     </td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;"><strong>Databases</strong></td>
+</table>
+
+<table>
+  <tr>
+    <td><strong>Databases</strong></td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;">
+  <tr>
+    <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50" height="50" title="PostgreSQL">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" height="50" title="MongoDB">
       <br><sub>PostgreSQL · MongoDB</sub>
     </td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;"><strong>Testing</strong></td>
+</table>
+
+<table>
+  <tr>
+    <td><strong>Testing</strong></td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;">
+  <tr>
+    <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="50" height="50" title="Jest">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="50" height="50" title="Playwright">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" width="50" height="50" title="Vitest">
       <br><sub>JUnit 5 · Mockito · Testcontainers · Playwright · Jest · Vitest</sub>
     </td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;"><strong>DevOps & CI/CD</strong></td>
+</table>
+
+<table>
+  <tr>
+    <td><strong>DevOps & CI/CD</strong></td>
   </tr>
-  <tr style="border: none; background-color: inherit;">
-    <td style="border: none; background-color: inherit;">
+  <tr>
+    <td>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="50" height="50">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50">
